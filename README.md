@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ## QuickContact · Dijital Kartvizit (vCard + QR)
 QuickContact, fiziksel kartvizit taşıma derdini ortadan kaldırmak için tasarlanmış, tek sayfalık mini bir web uygulamasıdır.  
 Kayıt olmadan, yalnızca tarayıcı tarafında çalışarak **vCard (VCF) dosyası** ve **QR kod** üretir.
