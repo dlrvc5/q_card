@@ -1,0 +1,22 @@
+{
+  "name": "quickcontact-q-card",
+  "version": "1.0.0",
+  "description": "QuickContact - Mini vCard (VCF) & QR web uygulaması. Kayıt gerektirmeden dijital kartvizit üretimi.",
+  "private": true,
+  "scripts": {
+    "start": "npx serve .",
+    "preview": "npx serve ."
+  },
+  "keywords": [
+    "vcard",
+    "vcf",
+    "qr",
+    "digital-business-card",
+    "kartvizit"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {}
+}
+
